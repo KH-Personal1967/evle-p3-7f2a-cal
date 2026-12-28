@@ -1,5 +1,5 @@
 {
-  "updatedUtc": "2026-12-28T21:07:48.079Z",
+  "updatedUtc": "2026-12-28T21:08:39.916Z",
   "events": [
     {
       "id": 1,
@@ -984,8 +984,8 @@
     },
     {
       "label": "Sheet Index Freeze",
-      "start": "2027-06-29",
-      "end": "2027-06-29",
+      "start": "2027-06-16",
+      "end": "2027-06-16",
       "cat": "freeze",
       "crit": false,
       "details": "",
