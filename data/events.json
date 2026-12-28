@@ -1,5 +1,5 @@
 {
-  "updatedUtc": "2026-12-28T21:15:40.428Z",
+  "updatedUtc": "2026-12-28T21:18:46.559Z",
   "events": [
     {
       "id": 1,
@@ -270,15 +270,6 @@
       "cat": "rollplot",
       "crit": false,
       "details": "Uploaded to ST SP by EOD"
-    },
-    {
-      "id": 32,
-      "label": "All Discipline Preliminary PL Freeze",
-      "start": "2027-01-15",
-      "end": "2027-01-15",
-      "cat": "freeze",
-      "crit": true,
-      "details": ""
     },
     {
       "id": 33,
