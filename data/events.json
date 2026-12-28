@@ -1,5 +1,5 @@
 {
-  "updatedUtc": "2026-12-28T21:10:16.812Z",
+  "updatedUtc": "2026-12-28T21:11:06.699Z",
   "events": [
     {
       "id": 1,
@@ -2052,6 +2052,15 @@
       "crit": false,
       "details": "",
       "id": 433
+    },
+    {
+      "label": "Incorporate IDR Review Comments",
+      "start": "2027-05-31",
+      "end": "2027-06-18",
+      "cat": "idr",
+      "crit": false,
+      "details": "",
+      "id": 434
     }
   ]
 }
