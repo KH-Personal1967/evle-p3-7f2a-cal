@@ -1,5 +1,5 @@
 {
-  "updatedUtc": "2026-12-28T21:08:39.916Z",
+  "updatedUtc": "2026-12-28T21:09:01.950Z",
   "events": [
     {
       "id": 1,
@@ -975,8 +975,8 @@
     },
     {
       "label": "Verify Virtual IDR/Workshop Review Comments for QC",
-      "start": "2027-06-21",
-      "end": "2027-06-24",
+      "start": "2027-06-22",
+      "end": "2027-06-25",
       "cat": "idr",
       "crit": false,
       "details": "",
